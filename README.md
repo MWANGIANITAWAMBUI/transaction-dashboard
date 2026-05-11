@@ -108,19 +108,6 @@ Each transaction in `data/transactions.json` follows this shape:
 
 ---
 
-## 🎯 CV / LinkedIn Skills This Demonstrates
 
-- ✅ Vanilla JavaScript (ES6+)
-- ✅ REST API consumption (Fetch API)
-- ✅ Modular JavaScript architecture
-- ✅ Array methods: filter, map, reduce, sort
-- ✅ Async/await and Promises
-- ✅ DOM manipulation & event handling
-- ✅ CSS Grid & Flexbox
-- ✅ CSS Custom Properties (design tokens)
-- ✅ SVG generation with JavaScript
-- ✅ Git version control
 
----
-
-*Built by Anita | Portfolio Project 2 | 2025*
+*Built by Anita | Project | 2025*
